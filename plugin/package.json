@@ -1,0 +1,53 @@
+{
+  "name": "dsh-soul-world",
+  "version": "0.4.0",
+  "private": true,
+  "license": "MIT",
+  "description": "Soul World · 私人记忆、心情、生活和日记，供标准会话按需调用。",
+  "type": "module",
+  "main": "src/desktop.js",
+  "files": ["src", "cordis.patch.yml", "locale", "icon.svg", "DESKTOP.md"],
+  "icon": "icon.svg",
+  "peerDependencies": { "@deepseek-ai/schemastery": "3.20.1" },
+  "peerDependenciesMeta": { "@deepseek-ai/schemastery": { "optional": true } },
+  "engines": {
+    "node": "^24.16.0 || >=26.1.0",
+    "dsh": "0.2.2-rc.5 || 0.3.0-rc.4"
+  },
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" }
+  },
+  "scripts": {
+    "desktop:pack": "node scripts/desktop-pack.mjs",
+    "desktop:test": "node scripts/desktop-test.mjs",
+    "desktop:page": "node scripts/page-test.mjs",
+    "desktop:dashboard": "node scripts/dashboard-test.mjs",
+    "discord": "node scripts/native-launch.mjs --discord",
+    "drawing": "node scripts/drawing-check.mjs",
+    "demo": "node scripts/phase2-demo.mjs",
+    "dsh:selftest": "node scripts/native-launch.mjs --self-test",
+    "dsh:chat": "node scripts/native-launch.mjs --chat",
+    "play": "node scripts/phase2-play.mjs",
+    "play:phase3": "node scripts/phase3-play.mjs",
+    "play:phase5": "node scripts/phase5-play.mjs",
+    "play:exploration": "node scripts/phase5_5-play.mjs",
+    "play:phase6": "node scripts/phase6-play.mjs",
+    "play:discord": "node scripts/phase6-discord.mjs",
+    "profile:discord": "node scripts/phase6-profile.mjs --discord",
+    "test:discord": "node scripts/test-synthetic.mjs --discord",
+    "test:seedream": "node scripts/test-synthetic.mjs --seedream",
+    "test:handover": "node scripts/test-synthetic.mjs --handover",
+    "profile:phase6": "node scripts/phase6-profile.mjs",
+    "test:phase6": "node scripts/test-synthetic.mjs --phase6",
+    "test:exploration": "node scripts/test-synthetic.mjs --exploration",
+    "test:phase5": "node scripts/test-synthetic.mjs --phase5",
+    "test:migration": "node --test --test-reporter=spec test/phase5-migration.test.js",
+    "play:phase4": "node scripts/phase4-play.mjs",
+    "test:phase4": "node scripts/test-synthetic.mjs --phase4",
+    "test:phase3": "node scripts/test-synthetic.mjs --phase3",
+    "test:phase2": "node scripts/test-synthetic.mjs --phase2",
+    "test:integrated": "node scripts/test-synthetic.mjs",
+    "test": "node scripts/test-synthetic.mjs",
+    "test:host": "node --test --test-reporter=spec test/"
+  }
+}

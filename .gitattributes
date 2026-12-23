@@ -1,0 +1,2 @@
+# Windows runs batch files reliably only with its own line ends, also from a download.
+*.cmd text eol=crlf

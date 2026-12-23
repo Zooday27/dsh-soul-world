@@ -1,0 +1,4 @@
+# Desktop profile. The installer owns this entry's enabled state.
+- insert:
+    - id: soulworld
+      name: dsh-soul-world

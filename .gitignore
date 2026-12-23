@@ -1,0 +1,41 @@
+# Keys and personal settings. Only the template with placeholders is public.
+.env
+.env.*
+!.env.local.example
+*.key
+*.pem
+*.p12
+*.vault
+secrets/
+credentials/
+
+# What a character knows: persona, written background, notes, pictures, chats
+.persona-local/
+persona.md
+*.sqlite*
+*.db
+*.db-*
+media/
+backups/
+dsh-session-*.zip
+session.v*.jsonl
+
+# Local state, packages, test and build scratch
+data/
+logs/
+*.log
+*.tgz
+*.tmp
+.cache/
+coverage/
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+RESUME.md
+
+# System and editor
+Thumbs.db
+.DS_Store
+.vscode/
+.idea/
