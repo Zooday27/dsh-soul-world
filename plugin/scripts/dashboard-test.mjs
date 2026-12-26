@@ -1,5 +1,5 @@
 // The page 「心世界」 as the owner meets it, in the complete installed Desktop
-// 0.3.0-rc.4 with a throw-away profile and three invented weeks in the store.
+// with a throw-away profile and three invented weeks in the store.
 // Looks at every tab with mouse and keyboard, and at what looking leaves behind.
 // Synthetic text and painted pictures, no network, no real window.
 //   node scripts/dashboard-test.mjs [--artifact] [--pictures <folder>]

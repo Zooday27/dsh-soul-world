@@ -1,5 +1,5 @@
 // The settings page as the owner meets it, in the complete installed Desktop
-// 0.3.0-rc.4 with a throw-away profile. Installs the package through the window,
+// with a throw-away profile. Installs the package through the window,
 // uses the page with mouse and keyboard, writes in the file by hand as well, and
 // looks at what the model then gets. Synthetic text, no network, no real window.
 //   node scripts/page-test.mjs [--artifact] [--pictures <folder>]

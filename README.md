@@ -21,10 +21,10 @@ The user interface, the prompts and the detailed guides are in Chinese. No perso
 | | |
 |---|---|
 | System | Windows x64 |
-| DSH | Desktop 0.3.0-rc.4 for everything below. The plugin also loads in the 0.2.2-rc.5 command line runtime, without the pages |
+| DSH | Desktop 0.3.0-rc.5 or 0.3.0-rc.4 for everything below. The plugin also loads in the 0.2.2-rc.5 command line runtime, without the pages |
 | Node.js | 24.16 or newer in the 24 line, or 26.1 and newer. Only to build the package, run the tests or use the Discord bridge |
 
-DSH is at release-candidate stage and its plugin interfaces still change. Other versions are not tested.
+DSH is at release-candidate stage and its plugin interfaces still change. Other versions are not tested, and DSH does not load the plugin on them. After an update of DSH, look for a new release here.
 
 ## Quick start: DSH Desktop
 

@@ -1,6 +1,6 @@
 {
   "name": "dsh-soul-world",
-  "version": "0.4.0",
+  "version": "0.4.1",
   "private": true,
   "license": "MIT",
   "description": "Soul World · 私人记忆、心情、生活和日记，供标准会话按需调用。",
@@ -12,7 +12,7 @@
   "peerDependenciesMeta": { "@deepseek-ai/schemastery": { "optional": true } },
   "engines": {
     "node": "^24.16.0 || >=26.1.0",
-    "dsh": "0.2.2-rc.5 || 0.3.0-rc.4"
+    "dsh": "0.2.2-rc.5 || 0.3.0-rc.4 || 0.3.0-rc.5"
   },
   "dsh": {
     "bundle": { "patch": "./cordis.patch.yml" }

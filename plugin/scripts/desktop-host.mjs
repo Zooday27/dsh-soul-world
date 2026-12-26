@@ -1,4 +1,4 @@
-// DSH Desktop 0.3.0-rc.4 uses this profile bootstrap and PluginManager.
+// DSH Desktop 0.3.0 uses this profile bootstrap and PluginManager.
 // Only text chat is exercised. No desktop shell, WebServer or external model.
 import {appendFileSync,existsSync,mkdtempSync,readdirSync,readFileSync,writeFileSync,realpathSync,mkdirSync,rmSync} from 'node:fs'
 import {spawn} from 'node:child_process'
@@ -40,7 +40,8 @@ async function boot(){
   process.env.DSH_PRIMARY_RUNTIME=join(installed,'primary-runtime')
   const wire=syntheticWire()
   const installAnchor=join(lib,'dsh','package.json')
-  check(JSON.parse(readFileSync(installAnchor)).version==='0.3.0-rc.4','VERSION')
+  const {engines}=JSON.parse(readFileSync(new URL('../package.json',import.meta.url),'utf8'))
+  check(engines.dsh.split('||').some(v=>v.trim()===JSON.parse(readFileSync(installAnchor,'utf8')).version),'VERSION')
   const yaml=createRequire(import.meta.url)(join(modules,'yaml'))
   const {initProfile,loadProfileDirectory,loadLayeredEnv}=await loader('dsh-app-boot')
   const {runProfile}=await loader('dsh','profile-boot.js')

@@ -1,10 +1,10 @@
 # Soul World · 心世界
 
-适用于 Windows 版 DeepSeek Harness Desktop 0.3.0-rc.4。使用 Desktop 自己的模型和会话，不另开聊天进程。
+适用于 Windows 版 DeepSeek Harness Desktop 0.3.0-rc.5 和 0.3.0-rc.4。使用 Desktop 自己的模型和会话，不另开聊天进程。
 
 ## 安装和试用
 
-1. 在「插件 → + 添加插件 → 安装第三方插件」的「包名或地址」中粘贴本地 `dsh-soul-world-0.4.0.tgz` 的完整路径，不加引号、不解压。
+1. 在「插件 → + 添加插件 → 安装第三方插件」的「包名或地址」中粘贴本地 `dsh-soul-world-0.4.1.tgz` 的完整路径，不加引号、不解压。
 2. 点「安装」，确认后点「立即启用」。也可以从「已安装插件」打开「Soul World · 心世界」的开关。无需设置 DSH_HOME 或另填密钥。
 3. 打开「设置」，在左边的「Soul World · 心世界」里填人物说明，其他都可以不填。见「设置页」。
 4. 新建「标准模式」或「心世界聊天」会话，发「请用 soul_remember 记下纸船叫银杏」。再开一个同配置的会话，发「请用 soul_recall 查一下纸船的名字」。
@@ -125,11 +125,13 @@
 
 ## 本地维护
 
-在源码的 `plugin` 目录运行 `npm run desktop:pack` 生成 `data\dsh-soul-world-0.4.0.tgz`。使用 Windows 自带 tar 和 Node，无安装脚本。升级前先卸载旧包，保留本地安装文件供 Desktop 重新解析依赖。
+在源码的 `plugin` 目录运行 `npm run desktop:pack` 生成 `data\dsh-soul-world-0.4.1.tgz`。使用 Windows 自带 tar 和 Node，无安装脚本。升级前先卸载旧包，保留本地安装文件供 Desktop 重新解析依赖。
 
 升级和卸载都不动设置，重新装上以后原来的设置还在。
 
-0.4.0 写下的数据，包括 Discord 写进来的，0.3.1 到 0.3.7 仍能打开。0.3.4 以前的旧版看不到图片和头像的记录，不影响其他内容。
+DSH 自己更新以后，如果插件没有写明支持那个版本，DSH 会停用它，并提示「不兼容」。记忆和设置都还在，换上支持新版本的插件包就好。
+
+0.4.1 写下的数据，包括 Discord 写进来的，0.3.1 到 0.4.0 仍能打开。0.3.4 以前的旧版看不到图片和头像的记录，不影响其他内容。
 
 运行 `node scripts/desktop-test.mjs --artifact` 验证交付包。测试使用安装版 Electron、DSH 原生 profile 引导、离线 pnpm、插件管理器、设置、会话控制器和 AgentLoop。模型 HTTP 回包为合成数据。临时配置只装入测试所需的服务，关闭文件、终端和技能发现等外围功能。测试不操作真实桌面窗口、登录账户、调用付费模型或连接 Discord。其中一步会用安装版 DSH 另开一个 Discord 窗口，和桌面版同时读写同一个临时记忆库。画图那一步的绘图服务也是模拟的。
 
